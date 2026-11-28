@@ -20,13 +20,10 @@ DrissionPage 是一个基于 python 的网页自动化工具。
 
 <table>
 <tr>
-<td width="50%">
+<td>
   <a href="https://mooproxy.net/?utm_source=drissionpage"><img src="https://drissionpage.cn/img/mooproxy.jpeg"/></a><br/>
 <a href="https://mooproxy.net/?utm_source=drissionpage">Mooproxy 全球住宅代理 IP｜海量优质 IP 池，拥有1亿优质住宅IP资源，一手自营IP池，低至 0.2 U/GB｜注册即送 500M 免费流量，先体验，好用再买｜流量永久有效，不限使用时间，大规模 IP 池、低门槛体验、长期有效流量，让代理预算真正花在业务上！</a>
   </td>
-
-<td width="50%"><a href="https://proxylane.dev/redeem?code=DRISSIONPAGE3GB&utm_source=drissionpage&utm_medium=partnership&utm_campaign=drissionpage_sponsor_202610&utm_content=github_readme" target="_blank"><img src="https://drissionpage.cn/img/proxylane.png"/></a><br/>
-<a href="https://proxylane.dev/redeem?code=DRISSIONPAGE3GB&utm_source=drissionpage&utm_medium=partnership&utm_campaign=drissionpage_sponsor_202610&utm_content=github_readme" target="_blank">ProxyLane 住宅代理覆盖 195 个国家，含中国电信、联通、移动住宅 IP；95%+ IP 获 Scamalytics 低风险评级，可按城市、ISP、ASN 定向，粘性会话最长 72 小时。DrissionPage 5.0 起，set_proxy() 和 new_context(proxy=...) 直接支持账号密码代理：每个上下文一个会话名、一个独立住宅 IP，适合多账号、批量注册、AI Agent 和分地区采集。新用户凭优惠码 DRISSIONPAGE3GB 注册即可免费领取 3GB，付费流量永不过期。</a></td>
 </tr>
   
   </table>
