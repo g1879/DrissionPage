@@ -24,7 +24,7 @@ def get_ele_txt(e):
                    'samp', 'small', 'time', 'u', 'var', 'wbr', 'button', 'slot', 'content')
     # 后面添加换行的元素
     wrap_after_list = ('p', 'div', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'ol', 'li', 'blockquote', 'header',
-                       'footer', 'address' 'article', 'aside', 'main', 'nav', 'section', 'figcaption', 'summary')
+                       'footer', 'address', 'article', 'aside', 'main', 'nav', 'section', 'figcaption', 'summary')
     # 不获取文本的元素
     noText_list = ('script', 'style', 'video', 'audio', 'iframe', 'embed', 'noscript', 'canvas', 'template')
     # 用/t分隔的元素

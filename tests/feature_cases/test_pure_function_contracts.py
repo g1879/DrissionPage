@@ -227,6 +227,9 @@ def test_web_contracts():
     html_ele = common.make_session_ele('<div>one <span>two</span><br>three &amp; four</div>')
     assert_equal(get_ele_txt(html_ele), 'one two\nthree & four', 'element text should preserve inline and br semantics')
 
+    blocks = common.make_session_ele('<div><address>Street</address><span>Order</span><article>Item</article>Price</div>')
+    assert_equal(get_ele_txt(blocks), 'Street\nOrder\nItem\nPrice', 'address and article should end with a line break')
+
     link_cases = (
         ('../asset.js', 'https://example.com/a/b/', 'https://example.com/a/asset.js'),
         ('//cdn.example.com/x', 'https://example.com/a', 'https://cdn.example.com/x'),
